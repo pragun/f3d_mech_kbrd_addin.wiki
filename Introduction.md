@@ -1,4 +1,4 @@
-### What does this Add-In do?
+![Generate Keyboard Layout](images/gen_keyboard_layout.png)### What does this Add-In do?
 1. It accepts the same syntax as used by the famous [Keyboard Layout Editor](http://www.keyboard-layout-editor.com/) to generate a Sketch within
 Fusion 360 with position information & metadata for each key.
 ![Generate Keyboard Layout](https://raw.githubusercontent.com/pragun/f3d_mech_kbrd_addin/master/assets/img/gen_keyboard_layout.png)

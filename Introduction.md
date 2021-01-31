@@ -1,5 +1,3 @@
-## Welcome to the documentation for F3D Tools for Keyboard Design
-
 ### What does this Add-In do?
 1. It accepts the same syntax as used by the famous [Keyboard Layout Editor](http://www.keyboard-layout-editor.com/) to generate a Sketch within
 Fusion 360 with position information & metadata for each key.

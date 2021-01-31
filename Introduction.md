@@ -1,7 +1,6 @@
 ### What does this Add-In do?
 1. It accepts the same syntax as used by the famous [Keyboard Layout Editor](http://www.keyboard-layout-editor.com/) to generate a Sketch within
 Fusion 360 with position information & metadata for each key.
-![Generate Keyboard Layout](images/gen_keyboard_layout.png)
 [[images/gen_keyboard_layout.png]]
 
 2. It *Adds-In* much missing functionality as offered by other CAD programs under names such as "Sketch Driven Component Placement", "Sketch Driven Pattern", etc
